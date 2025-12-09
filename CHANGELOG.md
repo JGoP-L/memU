@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.7.1](https://github.com/NevaMind-AI/memU/compare/v0.7.0...v0.7.1) (2025-12-09)
+
+
+### Bug Fixes
+
+* example 3 output ([#117](https://github.com/NevaMind-AI/memU/issues/117)) ([65ef7c6](https://github.com/NevaMind-AI/memU/commit/65ef7c6a497047f0f86938cf77ee4602a630216b))
+
+
+### Documentation
+
+* clearer introduction and new agent examples ([#115](https://github.com/NevaMind-AI/memU/issues/115)) ([da27875](https://github.com/NevaMind-AI/memU/commit/da2787536d91490f7a96a0c7379abd1ad1c6d9ac))
+
 ## [0.7.0](https://github.com/NevaMind-AI/memU/compare/v0.6.0...v0.7.0) (2025-12-05)
 
 
